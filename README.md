@@ -62,4 +62,4 @@ Kostya Shishkov reverse-engineered VGPixel and published its structure and code 
 
 ## License
 
-MIT. See `LICENSE`.
+Public domain (The Unlicense). See `LICENSE`.
